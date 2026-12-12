@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>你好，世界</title>
+    <link href="/2026/12/12/hello-world/"/>
+    <url>/2026/12/12/hello-world/</url>
+    
+    <content type="html"><![CDATA[<p>折腾了几天，这个博客总算上线了。</p><p>这里会放一些学习笔记、CTF 题解，以及偶尔的生活随笔。不一定高产，但希望每篇都写得清楚。</p><span id="more"></span><h2 id="这个站是怎么搭的"><a href="#这个站是怎么搭的" class="headerlink" title="这个站是怎么搭的"></a>这个站是怎么搭的</h2><ul><li>框架：<a href="https://hexo.io/">Hexo</a></li><li>主题：<a href="https://github.com/fluid-dev/hexo-theme-fluid">Fluid</a></li><li>托管：GitHub Pages</li><li>写作：Markdown</li></ul><h2 id="以后怎么加文章"><a href="#以后怎么加文章" class="headerlink" title="以后怎么加文章"></a>以后怎么加文章</h2><p>在 <code>source/_posts</code> 目录下新建一个 <code>.md</code> 文件，开头写上这一段：</p><figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs markdown">---<br>title: 文章标题<br>date: 2026-12-12 20:00:00<br>tags:<br><span class="hljs-bullet">  -</span> 标签一<br>categories:<br><span class="hljs-section">  - 分类一</span><br><span class="hljs-section">---</span><br></code></pre></td></tr></table></figure><p>然后正文直接用 Markdown 写就行了。图片放在自动生成的同名文件夹里（比如 <code>source/_posts/文章标题/</code>），正文里用 <code>![](图片名.png)</code> 引用。</p><p>写完之后运行一条命令生成并发布：</p><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs bash">npm run build     <span class="hljs-comment"># 生成到 public 目录</span><br>npx hexo deploy   <span class="hljs-comment"># 推送到 GitHub Pages</span><br></code></pre></td></tr></table></figure><h2 id="关于这个站"><a href="#关于这个站" class="headerlink" title="关于这个站"></a>关于这个站</h2><p>右上角的月亮可以切换暗色模式，导航栏的放大镜可以搜索文章内容，文章页右侧会显示目录。</p><p>欢迎常来。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>随笔</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>建站</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  
+</search>
