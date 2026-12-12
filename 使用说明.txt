@@ -1,0 +1,72 @@
+sixone-61 博客 · 使用说明
+================================
+
+一、这个文件夹是什么
+--------------------
+这是博客的"源码"（Hexo + Fluid 主题）。
+你在里面写文章，用一条命令生成网页，再推送上去，网站就更新了。
+
+文件夹里几个关键位置：
+  source/_posts/         ← 你的文章（Markdown 文件）放这里
+  source/about/          ← "关于"页面的内容
+  source/img/            ← 图片（首页大图、头像、图标都在这）
+  _config.yml            ← 站点总配置（标题、网址、发布设置）
+  _config.fluid.yml      ← 主题配置（配色、菜单、背景图、功能开关）
+  public/                ← 生成出来的网页（自动生成，不用手改）
+  themes/                ← 空的，主题是从 npm 装的，不用管
+
+二、写一篇新文章
+----------------
+1. 在 source/_posts/ 里新建一个文件，比如 "我的第一篇CTF.md"
+2. 文件开头先写这一段（两行 --- 中间的部分）：
+
+---
+title: 我的第一篇CTF
+date: 2026-12-12 20:00:00
+tags:
+  - CTF
+  - Web
+categories:
+  - 学习笔记
+---
+
+3. 下面直接用 Markdown 写正文（# 标题、**加粗**、```代码块``` 都行）
+4. 图片：会自动在 source/_posts/ 生成同名文件夹
+   （比如 source/_posts/我的第一篇CTF/），把图片丢进去，
+   正文里写 ![](图片名.png) 就能显示。
+
+三、本地看效果（可选，但推荐先看再发）
+--------------------------------------
+在这个文件夹打开命令行，运行：
+
+    npm run server
+
+然后浏览器打开 http://localhost:4000
+看完按 Ctrl+C 停止。
+
+四、发布到网上
+--------------
+在这个文件夹打开命令行，依次运行：
+
+    npm run build
+    npx hexo deploy
+
+等提示 Deploy done，等 1~2 分钟打开 https://sixone-61.github.io/ 就能看到新文章。
+
+五、想改外观（都在 _config.fluid.yml 里改）
+-------------------------------------------
+  index.banner_img        首页大背景图
+  index.slogan.text       首页那两行打字机文字（可以写多行，随机显示）
+  navbar.blog_title       左上角站点名
+  color.*                 各种颜色（亮色/暗色分开配）
+  post.banner_img         文章页顶部背景图
+  about.name / intro      关于页的名字和简介
+  links.items             友链列表
+
+改完图片就放进 source/img/，然后写 /img/文件名.jpg 这样引用。
+
+六、注意
+--------
+- 别删 .git 目录，否则没法推送更新（源码也备份在 GitHub 的 blog-source 分支，真丢了可以从那里拉回来）。
+- 文章日期用 YYYY-MM-DD HH:mm:ss 格式，写错了首页排序会乱。
+- 发布用的是 GitHub Pages，推上去后要等一两分钟才生效，属于正常现象。

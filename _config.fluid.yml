@@ -1,0 +1,200 @@
+#---------------------------
+# Fluid 主题站点配置（只写需要覆盖的项，其余沿用主题默认值）
+# 主题完整配置见：node_modules/hexo-theme-fluid/_config.yml
+# 配置指南：https://hexo.fluid-dev.com/docs/guide/
+#---------------------------
+
+# 站点图标
+favicon: /img/favicon.svg
+apple_touch_icon: /img/favicon.svg
+
+# 打字机效果
+fun_features:
+  typing:
+    enable: true
+    typeSpeed: 85
+    cursorChar: "_"
+    loop: false
+    scope: []
+
+# 暗色模式（自动跟随系统/时间）
+dark_mode:
+  enable: true
+  default: auto
+
+# 配色（深靛蓝 + 浅灰背景）
+color:
+  body_bg_color: "#eef1f7"
+  body_bg_color_dark: "#171b26"
+  navbar_bg_color: "#243b53"
+  navbar_bg_color_dark: "#16233a"
+  board_color: "#ffffff"
+  board_color_dark: "#232c3b"
+
+# 导航栏
+navbar:
+  blog_title: "sixone-61 的博客"
+  menu:
+    - { key: "home", link: "/", icon: "iconfont icon-home-fill" }
+    - { key: "archive", link: "/archives/", icon: "iconfont icon-archive-fill" }
+    - { key: "category", link: "/categories/", icon: "iconfont icon-category-fill" }
+    - { key: "tag", link: "/tags/", icon: "iconfont icon-tags-fill" }
+    - { key: "links", link: "/links/", icon: "iconfont icon-link-fill" }
+    - { key: "about", link: "/about/", icon: "iconfont icon-user-fill" }
+
+# 搜索
+search:
+  enable: true
+  path: /local-search.xml
+  generate_path: /local-search.xml
+  field: post
+  content: true
+
+# 首屏
+banner:
+  random_img: false
+  parallax: true
+
+# 页脚
+footer:
+  content: '
+    <span>© 2026 sixone-61</span>
+    <i class="iconfont icon-love"></i>
+    <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a>
+    <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a>
+  '
+  statistics:
+    enable: false
+
+# 首页
+index:
+  banner_img: /img/banner-home.jpg
+  banner_img_height: 100
+  banner_mask_alpha: 0.35
+  slogan:
+    enable: true
+    text:
+      - "曲折穷途天地窄，重重灾劫生死危"
+      - "身如柳絮随风扬，无论云泥意贯一"
+  auto_excerpt:
+    enable: true
+  post_meta:
+    date: true
+    category: true
+    tag: true
+
+# 文章页
+post:
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 70
+  banner_mask_alpha: 0.35
+  default_index_img: /img/banner-alt.jpg
+  meta:
+    author:
+      enable: true
+    date:
+      enable: true
+      format: "LL a"
+    wordcount:
+      enable: true
+    min2read:
+      enable: true
+      awl: 2
+      wpm: 60
+  category_bar:
+    enable: true
+    specific: false
+  toc:
+    enable: true
+    expand_all: true
+    placement: right
+  copyright:
+    enable: true
+    license: "BY-NC-SA"
+    author:
+      enable: true
+    post_date:
+      enable: true
+      format: "LL"
+  prev_next:
+    enable: true
+  image_caption:
+    enable: true
+  image_zoom:
+    enable: true
+
+# 归档
+archive:
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 60
+  banner_mask_alpha: 0.35
+
+# 分类
+category:
+  enable: true
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 60
+  banner_mask_alpha: 0.35
+  order_by: "-length"
+  post_limit: 10
+
+# 标签
+tag:
+  enable: true
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 80
+  banner_mask_alpha: 0.35
+  tagcloud:
+    min_font: 15
+    max_font: 30
+    unit: px
+    start_color: "#8aa4c8"
+    end_color: "#243b53"
+
+# 关于页
+about:
+  enable: true
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 60
+  banner_mask_alpha: 0.35
+  avatar: /img/avatar.svg
+  name: "sixone-61"
+  intro: "一个记录学习与生活的地方"
+  icons:
+    - { class: "iconfont icon-github-fill", link: "https://github.com/sixone-61", tip: "GitHub" }
+
+# 自定义页
+page:
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 60
+  banner_mask_alpha: 0.35
+
+# 404
+page404:
+  enable: true
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 85
+  banner_mask_alpha: 0.35
+
+# 友链
+links:
+  enable: true
+  banner_img: /img/banner-default.jpg
+  banner_img_height: 60
+  banner_mask_alpha: 0.35
+  items:
+    - {
+      title: "WENYIQI 的博客",
+      intro: "记录学习与生活",
+      link: "https://wenyiqi.github.io/",
+      avatar: "/img/link-wenyiqi.svg"
+    }
+    - {
+      title: "GitHub",
+      intro: "sixone-61 的主页",
+      link: "https://github.com/sixone-61",
+      avatar: "/img/favicon.svg"
+    }
+  onerror_avatar: /img/avatar.svg
+  custom:
+    enable: false
